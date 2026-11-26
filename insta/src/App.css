@@ -1,0 +1,143 @@
+.main{
+  width: 1000px;
+  height: 600px;
+  background-color: aqua;
+  margin: auto;
+  border: solid black;
+}
+.Div{
+  width: 1000px;
+  height: 50px;
+  background-color: red;
+}
+.Div1{
+  width: 250px;
+  height: 50px;
+  background-color: greenyellow;
+  float: left;
+}
+.Div2{
+  width: 250px;
+  height: 50px; 
+  background-color: blueviolet;
+  float: left;
+}
+.Div3{
+  width: 250px;
+  height: 50px;
+  background-color: goldenrod;
+  float: left;
+}
+.Div4{
+  width: 250px;
+  height: 50px;
+  background-color: pink;
+  float: left;
+}
+.main2{
+  width: 1000px;
+  height: 600px;
+  
+}
+.one{
+  width: 250px;
+  height: 50px;
+  background-color: red;
+}
+.two{
+  width: 750px;
+  height: 250px;
+  background-color: lightgreen;
+  float: right;
+}
+.two img{
+  width: 100%;
+  height: 100%;
+}
+.three{
+  width: 250px;
+  height: 50px;
+  background-color: yellow;
+}
+.four{
+  width: 250px;
+  height: 50px;
+  background-color: green;
+}
+.five{
+  width: 250px;
+  height: 50px;
+  background-color: orange;
+}
+.six{
+  width: 250px;
+  height: 50px;
+  background-color: yellowgreen;
+}
+.seven{
+  width: 250px;
+  height: 50px;
+  background-color: blue;
+}
+
+.main3{
+  width: 1000px;
+  height: 600px;
+  
+}
+.D1{
+  width: 300px;
+  height: 150px;
+  background-color: blue;
+  float: left;
+}
+.D1 img{
+  width: 100%;
+  height: 100%;
+}
+.D2{
+  width: 400px;
+  height: 150px;
+  background-color: palevioletred;
+  float: left;
+}
+.D3{
+  width: 300px;
+  height: 150px;
+  background-color: green;
+  float: left;
+}
+.D3 img{
+  width: 100%;
+  height: 100%;
+}
+
+.main4{
+  width: 1000px;
+  height: 600px;
+  
+}
+.A{
+  width: 250px;
+  height: 100px;
+  background-color: yellow;
+  float: left;
+}
+.B{
+  width: 250px;
+  height: 100px;
+  background-color: green;
+  float: left;
+}
+.C{
+  width: 250px;
+  height: 100px;
+  background-color: orange;
+  float: left;
+}
+.D{
+  width: 250px;
+  height: 100px;
+  background-color: violet;
+  float: left;
+}
